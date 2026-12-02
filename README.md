@@ -3,6 +3,23 @@
 Một file chạy duy nhất (~19 MB, ~20 MB RAM), không cần Node.js, Docker hay database riêng.
 Chạy trên Windows, Linux, macOS, Raspberry Pi, Docker và Home Assistant OS.
 
+## Ảnh chụp màn hình
+
+<sub>Chụp từ chế độ <code>-demo</code> (router mô phỏng).</sub>
+
+<p align="center"><img src="docs/screenshots/tong-quan-router.png" alt="Tổng quan router: CPU, RAM, biểu đồ lưu lượng"><br><sub>Tổng quan router: CPU, RAM, biểu đồ lưu lượng</sub></p>
+
+<table>
+<tr>
+<td width="50%"><img src="docs/screenshots/so-do-mang.png" alt="Sơ đồ mạng kéo thả, nút đổi màu theo trạng thái"><br><sub>Sơ đồ mạng kéo thả, nút đổi màu theo trạng thái</sub></td>
+<td width="50%"><img src="docs/screenshots/thiet-bi.png" alt="Thiết bị theo dõi: ping, độ sẵn sàng 24 giờ"><br><sub>Thiết bị theo dõi: ping, độ sẵn sàng 24 giờ</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="docs/screenshots/wan.png" alt="WAN đa đường: link, Internet, ping, lưu lượng"><br><sub>WAN đa đường: link, Internet, ping, lưu lượng</sub></td>
+<td width="50%"><img src="docs/screenshots/kiem-tra-ai.png" alt="Kiểm tra bảo mật & hiệu suất, kèm lệnh khắc phục"><br><sub>Kiểm tra bảo mật & hiệu suất, kèm lệnh khắc phục</sub></td>
+</tr>
+</table>
+
 ## Tính năng
 
 - **Tổng quan nhiều router**: CPU, RAM, uptime, phiên bản, nhiệt độ, trạng thái WAN và số thiết bị lỗi trên một màn hình.
